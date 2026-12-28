@@ -2,6 +2,8 @@
 
 [![npm](https://img.shields.io/npm/v/@polyrama/mcp)](https://www.npmjs.com/package/@polyrama/mcp)
 [![CI](https://github.com/Polyrama/mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Polyrama/mcp/actions/workflows/ci.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-polyrama-mcp-1cbc7f6f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-polyrama-mcp-1cbc7f6f)
+
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server for
 [Polyrama](https://polyrama.io), the real-time terminal for prediction markets. It gives
